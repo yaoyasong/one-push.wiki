@@ -6,9 +6,12 @@ Spring Boot经过长期的发展，已经逐渐成为我微服务开发的首选
 
 ##使用的相关技术
 
-- spring boot及其starters
 - gradle
+- spring boot及其starters
 - websocket
 - mongodb
 - apns
 - docker
+
+## Gradle
+作为后起之秀，既支持原有的Maven仓库，又拥有简洁的语法，不仅仅可以做依赖管理，更是一个便捷的构建工具。
